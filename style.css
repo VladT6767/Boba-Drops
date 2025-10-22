@@ -8,3 +8,7 @@ body {
     background-color: aqua;
     color: purple;
 }
+
+img {
+    border-radius: 10px;
+}
